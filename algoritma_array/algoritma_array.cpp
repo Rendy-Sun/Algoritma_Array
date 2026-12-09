@@ -45,4 +45,20 @@ int main()
 	}
 	cout << "Nilai Maks = " << maks <<endl;
 	cout << "Nilai Min = " << min << endl;
+
+	//Pencarian data pada array
+	cout << endl;
+	cout << "Input untuk melakukan pencarian data = " <<endl;
+	int cari;
+	cin >> cari;
+	bool ada = false;
+	for (int i = 0; i < N; i++)
+	{
+		if (a[i] == cari)
+		{
+			cout << "Ada di [" << i << "]";
+			ada = true;break;
+		}
+	}
+	if (!ada) cout << "Tidak Ada";
 }
